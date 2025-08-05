@@ -63,7 +63,7 @@ namespace TShockAPI
 	}
 
 	/// <summary>
-	/// A custom HandledEventArgs that contains TShock's TSPlayer for the triggering uesr and the Terraria MP data stream.
+	/// A custom HandledEventArgs that contains TShock's TSPlayer for the triggering user and the Terraria MP data stream.
 	/// Differentiated by GetDataHandlerArgs because it can be handled and responds to being handled.
 	/// </summary>
 	public class GetDataHandledEventArgs : HandledEventArgs
